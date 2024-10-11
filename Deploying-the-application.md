@@ -7,7 +7,7 @@ Next, you need to set up the project to work with your databases. To do this, go
 
 > src/main/webapp/resources
 
-Make a copy of the hibernate.properties.origin file, removing the ".origin" extension from the name of the resulting copy (You should get "hibernate.properties")
+Make a copy of the application.properties.origin file, removing the ".origin" extension from the name of the resulting copy (You should get "hibernate.properties")
 
 Open the resulting file, we will carry out a couple of manipulations:
 
