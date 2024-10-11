@@ -1,4 +1,4 @@
-![Divinity Squad Bank](https://github.com/user-attachments/assets/00b3d0e3-e1ad-4b06-ac44-fbeb226467f2)
+![Divinity Squad Bank (1)](https://github.com/user-attachments/assets/f56d8d85-935c-4934-9f8c-3a9150f832ec)
 
 # Table of contents:
 
